@@ -14,7 +14,7 @@
 
 \section{Inleiding}%
 \label{sec:inleiding}
-
+\begin{comment}
 Waarover zal je bachelorproef gaan? Introduceer het thema en zorg dat volgende zaken zeker duidelijk aanwezig zijn:
 
 \begin{itemize}
@@ -31,17 +31,39 @@ De doelgroep moet ook concreet en duidelijk zijn, dus geen algemene of vaag gede
 Formuleer duidelijk de onderzoeksvraag! De begeleiders lezen nog steeds te veel voorstellen waarin we geen onderzoeksvraag terugvinden.
 
 Schrijf ook iets over de doelstelling. Wat zie je als het concrete eindresultaat van je onderzoek, naast de uitgeschreven scriptie? Is het een proof-of-concept, een rapport met aanbevelingen, \ldots Met welk eindresultaat kan je je bachelorproef als een succes beschouwen?
+\end{comment}
+
+Het Rijksinstituut voor de Sociale Verzekeringen der Zelfstandigen (RSVZ) is een openbare instelling van sociale zekerheid die zich inzet voor het sociaal statuut van zelfstandige ondernemers vanaf de start van hun zelfstandige activiteit tot na hun pensioen. Deze instelling heeft eveneens als doel een kennis- en expertisecentrum te zijn op het vlak van de sociale bescherming van de zelfstandige ondernemers. Het RSVZ vormt een brug tussen de zelfstandigen, sociaalverzekeringsfondsen en andere stakeholders. Om deze opdracht te vervullen zijn dossierbeheerders werkzaam in 13 kantoren verspreid over verschillende provincies. Zij behandelen en volgen de dossiers op, passen de sociale wetgeving toe om correcte beslissingen te nemen over de sociale rechten en verplichtingen van de zelfstandigen. Deze dossierbeheerders werken met de gemeenschappelijke applicatie Sequoia, die hen ondersteunt bij de behandeling en verwerking van dossiers.
+
+In het RSVZ wil men AI-bouwblokken gaan integreren in de werkprocessen en meer specifiek in de gebruikersinterface van de applicatie Sequoia met als doel de dossierbeheerder te ondersteunen bij dossierverwerking, dossieranalyse en besluitvorming.
+Het gebruik van AI in de administratieve processen kan de dossierbeheerders ondersteunen door informatie sneller op te zoeken en te verwerken, voorstellen van beslissingen te suggereren, concepten van briefwisseling op te stellen, automatische vertalingen en samenvattingen te maken en regels te controleren. Wanneer AI voorstellen doet, is het de taak van de dossierbeheerder om deze voorstellen te beoordelen en te controleren. De dossierbeheerder blijft eindverantwoordelijk. Hij kan de voorstellen goedkeuren, aanpassen en afwijzen of zelfs volledig negeren.
+
+Deze bachelorproef onderzoekt hoe controle- en interactiecomponenten in de gebruikersinterface van Sequoia kunnen worden ontworpen die de dossierbeheerder ondersteunen bij het valideren en bijsturen van AI-voorstellen in administratieve besluitvormingsprocessen met als doel de efficiëntie van de dossierverwerking te verhogen.
+De uitdaging is om een optimale samenwerking tussen AI en dossierbeheerders te ontwikkelen. Enerzijds moeten de AI-voorstellen betrouwbaar, begrijpelijk en transparant worden getoond aan de dossierbeheerder zodat zij de AI-componenten gebruiken in de werkprocessen. De feedback van de dossierbeheerder is belangrijk om de kwaliteit en bruikbaarheid van AI-toepas\-singen op lange termijn te verbeteren. Anderzijds mag er geen extra werklast ontstaan voor de dossierbeheerder. Een validatiecomponent in de gebruikersinterface die geen meerwaarde biedt of die de werklast verhoogt, zal niet of oppervlakkig worden gebruikt.
+
+Om de onderzoeksvraag goed te kunnen uitvoeren, worden de volgende deelvragen behandeld:
+\begin{itemize}
+	\item Welke vormen van human-AI-interacties zijn relevant binnen AI-ondersteunende administratieve besluitvorming?
+	\item Welke informatie heeft de dossierbeheerder nodig om AI-voorstellen te begrijpen, te vertrouwen en te beoordelen?
+	\item Met welke risico's moet rekening worden gehouden bij de validatie van AI-voorstellen door de dossierbeheerder?
+	\item Welke administratieve taken binnen de dossierverwerking kunnen door AI worden ondersteund?
+	\item Welke controle en interactiecomponenten kunnen worden gebruikt voor de verschillende types AI-output?
+	\item Hoe kunnen controle -en interactiecomponenten worden ontwikkeld in in de gebruikersinterface zodat deze componenten binnen het administratief proces worden gebruikt, rekening houdend met de behoeften en de risico's?
+	\item Hoe beoordelen de dossierbeheerders de gebruiksvriendelijkheid, bruikbaarheid en betrouwbaarheid van het interfaceprototype?
+\end{itemize}
+
+
 
 %---------- Stand van zaken ---------------------------------------------------
 
 \section{Literatuurstudie}%
 \label{sec:literatuurstudie}
-
+\begin{comment}
 Hier beschrijf je de \emph{state-of-the-art} rondom je gekozen onderzoeksdomein, d.w.z.\ een inleidende, doorlopende tekst over het onderzoeksdomein van je bachelorproef. Je steunt daarbij heel sterk op de professionele \emph{vakliteratuur}, en niet zozeer op populariserende teksten voor een breed publiek. Wat is de huidige stand van zaken in dit domein, en wat zijn nog eventuele open vragen (die misschien de aanleiding waren tot je onderzoeksvraag!)?
 
 Je mag de titel van deze sectie ook aanpassen (literatuurstudie, stand van zaken, enz.). Zijn er al gelijkaardige onderzoeken gevoerd? Wat concluderen ze? Wat is het verschil met jouw onderzoek?
 
-Verwijs bij elke introductie van een term of bewering over het domein naar de vakliteratuur, bijvoorbeeld~\autocite{Hykes2013}! Denk zeker goed na welke werken je refereert en waarom.
+Verwijs bij elke introductie van een term of bewering over het domein naar de vakliteratuur, bijvoorbeeld~\autocite{Haitsma2025}! Denk zeker goed na welke werken je refereert en waarom.
 
 Draag zorg voor correcte literatuurverwijzingen! Een bronvermelding hoort thuis \emph{binnen} de zin waar je je op die bron baseert, dus niet er buiten! Maak meteen een verwijzing als je gebruik maakt van een bron. Doe dit dus \emph{niet} aan het einde van een lange paragraaf. Baseer nooit teveel aansluitende tekst op eenzelfde bron.
 
@@ -55,6 +77,36 @@ Als je informatie over bronnen verzamelt in JabRef, zorg er dan voor dat alle no
 %   ...'')
 
 Je mag deze sectie nog verder onderverdelen in subsecties als dit de structuur van de tekst kan verduidelijken.
+\end{comment}
+
+De architectuur van het RSVZ steunt op vijf principes:
+\begin{itemize}
+	\item \textbf{Verwerking binnen de EU}\\
+	Alle gegevens en modellen worden verwerkt binnen de Europese Unie zonder uitzondering.
+	\item \textbf{De mens beslist}\\
+	Geen beslissing en geen brief vertrekt zonder menselijke validatie. Menselijk toezicht is aanwezig in elk component.
+	\item \textbf{Alles traceerbaar}\\
+	Elke stap van een component wordt gelogd en is tranceerbaar.
+	\item \textbf{Bronnen altijd zichtbaar}\\
+	Elk voorstel verwijst naar de stukken, regels en versies waarop het steunt.
+	\item \textbf{AI Act-conform van bij het ontwerp}\\
+	Transparantie, logging en menselijke controle worden ingebouwd, niet achteraf toegevoegd.
+\end{itemize}
+ \textcite{Haitsma2025} beschrijft menselijke betrokkenheid als een belangrijk onderdeel van de administratieve besluitvorming op basis van AI-voorstellen. Eerst en vooral kunnen dossierbeheerders fouten in AI-voorstellen vaststellen, beoordelen of de AI-voorstellen op een foutieve regelgeving zijn gebaseerd of opmerken dat tegenstrijdige informatie is gebruikt.
+ Daarnaast is de menselijke beoordeling van een dossier noodszakelijk om een correcte beslissing te kunnen nemen. Dossiers zijn verschillend en men moet rekening houden met de context die niet altijd kan worden omgezet naar bepaalde regels of parameters. Ten slotte moet de dossierbeheerder de beslissing kunnen verantwoorden en verklaren hoe de beslissing is tot stand gekomen.
+ Bovendien is de menselijke controle niet alleen beperkt bij de validatie van de AI-voorstellen maar moet de menselijke betrokkenheid worden toegepast in het gehele proces: zowel tijdens het ontwerp en de ontwikkeling (Human-in-Control), tijdens de verwerking (Human-on-the-loop), bij de individuele dossiers (human-in-the-loop) en na de beslissing (human-out-of-th-loop) \autocite{Haitsma2025}.
+
+Artikel 14 van de Europese AI-verordering \autocite{EuropeanCommission2024Article14} gelden verplichtingen bij besluitvorming dat het ontwerp van hoog-risicosystemen het effectief menselijk toezicht mogelijk moet maken. 
+
+Bij human-in-the-loop (HITL) is het de taak van de dossierbeheerders om de AI-voorstellen te controleren en te beoordelen. Zij kunnen voorstellen goedkeuren, aanpassen, afwijzen en zelfs volledig negeren. Uit het onderzoek van \autocite{Sele2024} blijkt dat mensen het belangrijk vinden om betrokken te zijn in het proces van besluitvorming. Wanneer mensen zelf kunnen ingrijpen tijdens het proces voelen ze zich meer betrokken en hebben ze ook meer vertrouwen in het resultaat. Bijgevolg zijn ze meer bereid om AI te gebruiken \autocite{Sele2024}.
+
+Het onderzoek \textcite{Kelly2023} toont eveneens aan dat de gebruikers AI sneller accepteren en gebruiken wanneer ze de AI-voorstellen vertrouwen en verwachten dat het gebruik van AI een positieve invloed heeft op het uitvoeren van hun werkzaamheden zonder dat dit extra inspanningen vergt. De dossierbeheerder moet overtuigd zijn dat ze door het gebruik van eenvoudige controle- en interactiecomponenten het werk efficiënter kunnen uitvoeren. Een validatiecomponent in de gebruikersinterface die geen meerwaarde biedt voor de dossierbeheerder of die de werklast verhoogt, zal niet of oppervlakkig worden gebruikt. De houding tegenover AI en mogelijke negatieve gevolgen kunnen factoren zijn die acceptatie van AI beïnvloeden \autocite{Kelly2023}. Uit hetzelfde onderzoek blijkt dat Volgens hetzelfde onderFoutief gegenereerde voorstellen kunnen grote gevolgen hebben voor de administratieve besluitvorming. 
+
+Menselijke validatie houdt ook een aantal risico's in. \textcite{Goddard2012} onderzoekt automation bias waarbij gebruikers te sterk vertrouwen op de output van geautomatiseerde systemen en de informatie en aanbevelingen overnemen zonder voldoende kritische beoordeling. Taakcomplexiteit, werkbelasting en tijdsdruk kunnen ertoe leiden dat gebruikers meer de output als vanzelfsprekend voor waar aannemen. Uit hetzelfde onderzoek blijkt dat het ontwerp van de interface van deze systemen de mate van automation bias kan beïnvloeden. Ook het onderzoek van \autocite{Haitsma2025} waarschuwt voor rubber-stamping of schijncontrole waarbij de menselijke validatie niet kritisch wordt uitgevoerd en de AI-uitvoer grotendeels automatisch wordt overgenomen. De controle- en interactiecomponenten moeten de dossierbeheerder ondersteunen bij het kritisch beoordelen van de AI-voorstellen. Dit kan door de voorstellen gepast te presenteren en aanvullende informatie te bieden over de redenering en betrouwbaarheid ervan zonder de cognitieve belasting te verhogen \autocite{Goddard2012}. 
+
+
+
+
 
 %---------- Methodologie ------------------------------------------------------
 \section{Methodologie}%
