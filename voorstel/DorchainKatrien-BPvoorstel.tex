@@ -7,8 +7,10 @@
 % Voor een voorstel in het Engels: voeg de documentclass-optie [english] toe.
 % Let op: kan enkel na toestemming van de bachelorproefcoördinator!
 \documentclass{hogent-article}
-
+%commentaar gebruiken
 \usepackage{comment}
+%fluo gebruiken 
+\usepackage{soul}
 % Invoegen bibliografiebestand
 \addbibresource{voorstel.bib}
 
@@ -24,7 +26,7 @@
 \academicyear{2026-2027} % TODO: pas het academiejaar aan
 
 % TODO: Werktitel
-\title{Ontwerp van controle- en interactiecomponenten in gebruikersinterface voor efficiënte, transparante en betrouwbare validatie van AI voorstellen binnen administratieve besluitvorming.}
+\title{Ontwerp van controle- en interactiecomponenten in de gebruikersinterface voor efficiënte, transparante en betrouwbare validatie van AI-voorstellen binnen administratieve besluitvorming}
 
 % TODO: Studentnaam en emailadres invullen
 \author{Katrien Dorchain}
@@ -38,7 +40,7 @@
 
 
 % TODO: Geef de co-promotor op
-\supervisor[Co-promotor]{Michiel Verhauwen (RSVZ, \href{mailto:Michiel.Hauwaert@rsvz-inasti.fgov.be}{Michiel.Hauwaert@rsvz-inasti.fgov.be})}
+\supervisor[Co-promotor]{Michiel Hauwaert (RSVZ, \href{mailto:Michiel.Hauwaert@rsvz-inasti.fgov.be}{Michiel.Hauwaert@rsvz-inasti.fgov.be})}
 
 % Binnen welke specialisatierichting uit 3TI situeert dit onderzoek zich?
 % Kies uit deze lijst:
@@ -53,12 +55,13 @@
 %
 \specialisation{Functional \& Business Analysis}
 \specialisation{Development}
-\keywords{Human-AI Interaction, Human oversight,AI validation, Explainable AI, User Experience,AI-assisted decision-making,Trust in AI,Human-in-the-Loop}
+\keywords{Human-AI Interaction, Human oversight, AI validation, Explainable AI, User Experience, AI-assisted decision-making, Trust in AI, Human-in-the-Loop}
 
 \begin{document}
 
 \begin{abstract}
-  Hier schrijf je de samenvatting van je voorstel, als een doorlopende tekst van één paragraaf. Let op: dit is geen inleiding, maar een samenvattende tekst van heel je voorstel met inleiding (voorstelling, kaderen thema), probleemstelling en centrale onderzoeksvraag, onderzoeksdoelstelling (wat zie je als het concrete resultaat van je bachelorproef?), voorgestelde methodologie, verwachte resultaten en meerwaarde van dit onderzoek (wat heeft de doelgroep aan het resultaat?).
+Het Rijksinstituut voor de Sociale Verzekeringen der Zelfstandigen (RSVZ) wil AI-bouwblokken integreren in de applicatie Sequoia om de dossierbeheerder te ondersteunen in de administratieve besluitvorming. De AI doet voorstellen maar de dossierbeheerder blijft eindverantwoordelijk en moet elk AI-voorstel valideren op een efficiënte en betrouwbare manier. Deze bachelorproef onderzoekt hoe controle- en interactiecomponenten in de gebruikersinterface van Sequoia kunnen worden ontworpen die de dossierbeheerders ondersteunen bij het valideren en bijsturen van AI-voorstellen. In het eerste deel wordt een analyse uitgevoerd met betrekking tot de requirements, de AI-output die leidt tot verschillende validatiemechanismen en het validatieniveau per component.  Op basis hiervan worden in het tweede deel prototypes ontwikkeld volgens de ontwerpprincipes van het RSVZ en steunend op de HAX-richtlijnen van Microsoft. De dossierbeheerders kunnen deze validatiecomponenten gebruiken in een experiment zodat de efficiëntie en de kwaliteit van de validatie kunnen worden gemeten. Verwacht wordt dat de dossierbeheerder de AI-voorstellen gericht gaat controleren en door de actieve controle foutieve voorstellen zal opmerken. De bachelorproef levert een prototype, een analyse en een advies voor het RSVZ op.
+
 \end{abstract}
 
 \tableofcontents
